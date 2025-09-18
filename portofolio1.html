@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio SMK RPL</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #0f172a;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 14px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    nav button:hover {
+      background: #334155;
+    }
+
+    section {
+      display: none;
+      padding: 30px;
+      animation: fadeIn 0.5s;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #1e293b;
+    }
+
+    footer {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Portofolio Saya</h1>
+    <p>SMK X - Rekayasa Perangkat Lunak</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('pribadi')">Data Pribadi</button>
+    <button onclick="showSection('tugas')">Tugas</button>
+    <button onclick="showSection('project')">Project</button>
+    <button onclick="showSection('lainnya')">Lainnya</button>
+  </nav>
+
+  <main>
+    <section id="pribadi" class="active">
+      <div class="card">
+        <h3>Data Pribadi</h3>
+        <p><b>Nama:</b>Shafira Alya Prayitno</p>
+        <p><b>Kelas:</b> X RPL</p>
+        <p><b>Sekolah:</b> SMK 20 Jakarta</p>
+        <p><b>Hobi:</b> Coding, Membaca, Gaming</p>
+      </div>
+    </section>
+
+    <section id="tugas">
+      <div class="card">
+        <h3>Tugas Sekolah</h3>
+        <ul>
+          <li>Tugas PKN: Presentasi tentang Demokrasi</li>
+          <li>Tugas RPL: Membuat Website Portfolio</li>
+          <li>Tugas Matematika: Latihan Fungsi</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="project">
+      <div class="card">
+        <h3>Project</h3>
+        <ul>
+          <li>Aplikasi Kasir dengan Java</li>
+          <li>Website Portfolio Pribadi (HTML, CSS, JS)</li>
+          <li>To-Do List App dengan Python</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="lainnya">
+      <div class="card">
+        <h3>Lainnya</h3>
+        <p>📌 Anggota Ekstrakurikuler English Club</p>
+        <p>📌 Pernah mengikuti lomba Storytelling dan Speech</p>
+        <p>📌 Bercita-cita menjadi Programmer Profesional</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Portofolio RPL - Dibuat dengan ❤ oleh Saya</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+</body>
+</html>
